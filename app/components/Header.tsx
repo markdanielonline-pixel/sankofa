@@ -21,7 +21,7 @@ const NAV = [
     label: "Publish",
     href:  "/submissions",
     children: [
-      { label: "Submit a Manuscript",     href: "/submissions",  desc: "Free to submit. Answered within 7 days." },
+      { label: "Submit a Manuscript",     href: "/submissions",  desc: "Currently closed until further notice." },
       { label: "How It Works",           href: "/how-it-works", desc: "From submission to shelf." },
       { label: "Our Books",              href: "/books",        desc: "The Sankofa list." },
       { label: "What We Publish",        href: "/what-we-publish", desc: "The stories we are looking for." },
@@ -666,7 +666,7 @@ export default function Header() {
           <div className="spDrawerSection">
             <span className="spDrawerGroup">Publish</span>
             {[
-              { label:"Submit a Manuscript",  href:"/submissions",  desc:"Free to submit. Answered within 7 days." },
+              { label:"Submit a Manuscript",  href:"/submissions",  desc:"Currently closed until further notice." },
               { label:"How It Works", href:"/how-it-works", desc:"From submission to shelf." },
           { label:"Our Books", href:"/books", desc:"The Sankofa list." },
           { label:"What We Publish", href:"/what-we-publish", desc:"The stories we are looking for." },

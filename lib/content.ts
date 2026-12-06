@@ -3,6 +3,8 @@
 // numbers (60%, 7 days, $50, 5 years...) can never drift between pages.
 
 export const FACTS = {
+  // Flip to true to reopen the submissions page and form.
+  submissionsOpen: false,
   royaltyPct: 60,
   responseDays: 7,
   termYears: 5,
